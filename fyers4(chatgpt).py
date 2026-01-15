@@ -40,11 +40,12 @@ except ImportError as e:
 # SECTION 1: CREDENTIALS & CONFIGURATION
 # ════════════════════════════════════════════════════════════════════════════════
 
-CLIENT_ID = "53Q1DLJK9Q-100"
-SECRET_KEY = "D92SXFS92P"
-USERNAME = "XV25464"
-TOTP_KEY = "3VB7QLWS5QAQHLCTQQZJD43TYIIGUYZR"
+CLIENT_ID = "YOUR_FYERS_CLIENT_ID"
+SECRET_KEY = "YOUR_SECRET_KEY"
+USERNAME = "YOUR_USERNAME"
+TOTP_KEY = "YOUR_TOTP_KEY"
 REDIRECT_URI = "https://www.google.com/"
+
 
 DESKTOP_PATH = os.path.expanduser("~/Desktop")
 PATHS = {
@@ -238,4 +239,5 @@ def main():
         print("Bot is Live. Authenticated with Fyers API.")
 
 if __name__ == "__main__":
+
     main()
